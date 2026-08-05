@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+
+# Large Yelp data & local database (download separately)
+Data/*.json
+Data/*.json.gz
+Notebooks/*.db
+*.db
+*.sqlite
+*.sqlite3
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local scratch / exports
+_extract_*.py
+_nb_extract.txt
+_sql_extract.txt
+Output/*
+!Output/.gitkeep
+Visual/*
+!Visual/.gitkeep
+!Visual/README.md
+!Output/README.md
